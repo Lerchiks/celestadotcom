@@ -1,36 +1,24 @@
-import { bezierSans } from '@/shared/fonts/fonts';
 import style from './NavigationBar.module.scss';
 
 export default function NavigationBar() {
     return (
         <div className={`${style['nav-bar-wrapper']}`}>
             <div className={style['nav-container']}>
-                <span
-                    className={`${style['nav-icon']}  ${bezierSans.className}`}
-                >
-                    Celesta
-                </span>
-
                 <nav>
                     <ul className={style['nav-ul']}>
                         <li>
                             <button className={style['nav-button']}>
+                                Организаторам
+                            </button>
+                        </li>
+                        <li>
+                            <button className={style['nav-button']}>
+                                Гостям
+                            </button>
+                        </li>
+                        <li>
+                            <button className={style['nav-button']}>
                                 Домой
-                            </button>
-                        </li>
-                        <li>
-                            <button className={style['nav-button']}>
-                                Исследуй
-                            </button>
-                        </li>
-                        <li>
-                            <button className={style['nav-button']}>
-                                Контакты
-                            </button>
-                        </li>
-                        <li>
-                            <button className={style['nav-button']}>
-                                Помощь
                             </button>
                         </li>
                     </ul>
@@ -46,9 +34,17 @@ export default function NavigationBar() {
                     <button
                         className={`${style['nav-button']} ${style['nav-button-create']}`}
                     >
-                        Создать ивент
+                        Регистрация
                     </button>
                 </div>
+            </div>
+
+            <div className={style['avatar-wrapper']}>
+                <img
+                    className={style['avatar']}
+                    src="/avatar.png"
+                    alt="Аватар пользователя"
+                />
             </div>
         </div>
     );
